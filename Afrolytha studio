@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Afrolytha Studio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #000;
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      font-size: 1.2em;
+      line-height: 2em;
+    }
+    li::before {
+      content: "• ";
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>Afrolytha Studio</h1>
+  <h2>Nuestros Servicios</h2>
+  <ul>
+    <li>✨ Manicura clásica y spa</li>
+    <li>💅 Pedicura tradicional y spa</li>
+    <li>💇‍♀️ Cuidado del cabello afro</li>
+    <li>🎨 Diseño de uñas artístico</li>
+    <li>💆 Tratamientos de belleza</li>
+  </ul>
+  <footer>Afrolytha Studio © 2025</footer>
+</body>
+</html>
